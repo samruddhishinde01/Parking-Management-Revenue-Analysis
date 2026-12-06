@@ -58,10 +58,10 @@ Data Cleaning, Exploratory Data Analysis, SQL Queries, Python, Data Visualizatio
 ## Dashboard Screenshots
 
 ### 1. Parking Overview
-![Parking Overview](parking_overview.png)
+![Parking Overview](Dashboard_Screenshots/Page1.png)
 
 ### 2. Vehicle Analysis
-![Vehicle Analysis](vehicle_analysis1.png)
+![Vehicle Analysis](Dashboard_Screenshots/Page2.png)
 
 ### 3. Parking Operations
-![Parking Operations](parking_operations.png)
+![Parking Operations](Dashboard_Screenshots/Page3.png)
